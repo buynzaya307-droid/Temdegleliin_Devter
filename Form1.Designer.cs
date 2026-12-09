@@ -36,6 +36,7 @@
             вэбАппToolStripMenuItem = new ToolStripMenuItem();
             цонхToolStripMenuItem = new ToolStripMenuItem();
             тусламжToolStripMenuItem = new ToolStripMenuItem();
+            aboutToolStripMenuItem = new ToolStripMenuItem();
             бусадToolStripMenuItem = new ToolStripMenuItem();
             toolStrip1 = new ToolStrip();
             newToolStripButton = new ToolStripButton();
@@ -53,16 +54,9 @@
             toolStripStatusLabel2 = new ToolStripStatusLabel();
             toolStripStatusLabel3 = new ToolStripStatusLabel();
             toolStripStatusLabel4 = new ToolStripStatusLabel();
-            tabControl1 = new TabControl();
-            tabPage1 = new TabPage();
-            tabPage2 = new TabPage();
-            richTextBox1 = new RichTextBox();
-            aboutToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             toolStrip1.SuspendLayout();
             statusStrip1.SuspendLayout();
-            tabControl1.SuspendLayout();
-            tabPage2.SuspendLayout();
             SuspendLayout();
             // 
             // menuStrip1
@@ -111,6 +105,13 @@
             тусламжToolStripMenuItem.Name = "тусламжToolStripMenuItem";
             тусламжToolStripMenuItem.Size = new Size(83, 24);
             тусламжToolStripMenuItem.Text = "Тусламж";
+            // 
+            // aboutToolStripMenuItem
+            // 
+            aboutToolStripMenuItem.Name = "aboutToolStripMenuItem";
+            aboutToolStripMenuItem.Size = new Size(133, 26);
+            aboutToolStripMenuItem.Text = "About";
+            aboutToolStripMenuItem.Click += aboutToolStripMenuItem_Click;
             // 
             // бусадToolStripMenuItem
             // 
@@ -219,6 +220,7 @@
             statusStrip1.Size = new Size(1032, 26);
             statusStrip1.TabIndex = 2;
             statusStrip1.Text = "statusStrip1";
+            statusStrip1.ItemClicked += statusStrip1_ItemClicked;
             // 
             // toolStripStatusLabel1
             // 
@@ -244,61 +246,11 @@
             toolStripStatusLabel4.Size = new Size(55, 20);
             toolStripStatusLabel4.Text = "Line : 1";
             // 
-            // tabControl1
-            // 
-            tabControl1.Controls.Add(tabPage1);
-            tabControl1.Controls.Add(tabPage2);
-            tabControl1.Dock = DockStyle.Fill;
-            tabControl1.Location = new Point(0, 55);
-            tabControl1.Name = "tabControl1";
-            tabControl1.SelectedIndex = 0;
-            tabControl1.Size = new Size(1032, 492);
-            tabControl1.TabIndex = 3;
-            // 
-            // tabPage1
-            // 
-            tabPage1.Location = new Point(4, 29);
-            tabPage1.Name = "tabPage1";
-            tabPage1.Padding = new Padding(3);
-            tabPage1.Size = new Size(1024, 459);
-            tabPage1.TabIndex = 0;
-            tabPage1.Text = "windwos1";
-            tabPage1.UseVisualStyleBackColor = true;
-            // 
-            // tabPage2
-            // 
-            tabPage2.Controls.Add(richTextBox1);
-            tabPage2.Location = new Point(4, 29);
-            tabPage2.Name = "tabPage2";
-            tabPage2.Padding = new Padding(3);
-            tabPage2.Size = new Size(1024, 459);
-            tabPage2.TabIndex = 1;
-            tabPage2.Text = "Тэмдэглэл*";
-            tabPage2.UseVisualStyleBackColor = true;
-            // 
-            // richTextBox1
-            // 
-            richTextBox1.Dock = DockStyle.Fill;
-            richTextBox1.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            richTextBox1.Location = new Point(3, 3);
-            richTextBox1.Name = "richTextBox1";
-            richTextBox1.Size = new Size(1018, 453);
-            richTextBox1.TabIndex = 0;
-            richTextBox1.Text = "Энд текстээ бичнэ";
-            // 
-            // aboutToolStripMenuItem
-            // 
-            aboutToolStripMenuItem.Name = "aboutToolStripMenuItem";
-            aboutToolStripMenuItem.Size = new Size(224, 26);
-            aboutToolStripMenuItem.Text = "About";
-            aboutToolStripMenuItem.Click += aboutToolStripMenuItem_Click;
-            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1032, 573);
-            Controls.Add(tabControl1);
             Controls.Add(statusStrip1);
             Controls.Add(toolStrip1);
             Controls.Add(menuStrip1);
@@ -313,8 +265,6 @@
             toolStrip1.PerformLayout();
             statusStrip1.ResumeLayout(false);
             statusStrip1.PerformLayout();
-            tabControl1.ResumeLayout(false);
-            tabPage2.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
         }
@@ -345,10 +295,6 @@
         private ToolStripStatusLabel toolStripStatusLabel2;
         private ToolStripStatusLabel toolStripStatusLabel3;
         private ToolStripStatusLabel toolStripStatusLabel4;
-        private TabControl tabControl1;
-        private TabPage tabPage1;
-        private TabPage tabPage2;
-        private RichTextBox richTextBox1;
         private ToolStripMenuItem aboutToolStripMenuItem;
     }
 }

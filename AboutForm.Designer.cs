@@ -33,6 +33,8 @@
             label3 = new Label();
             label4 = new Label();
             button1 = new Button();
+            label5 = new Label();
+            label6 = new Label();
             SuspendLayout();
             // 
             // label1
@@ -68,6 +70,7 @@
             label3.Size = new Size(333, 30);
             label3.TabIndex = 2;
             label3.Text = "Хийсэн он:  2026 ПХ-3 (МУБИС)";
+            label3.Click += label3_Click;
             // 
             // label4
             // 
@@ -93,12 +96,37 @@
             button1.Text = "OK";
             button1.UseVisualStyleBackColor = false;
             // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Font = new Font("Segoe UI", 13F);
+            label5.ForeColor = SystemColors.ButtonHighlight;
+            label5.Location = new Point(8, 187);
+            label5.Name = "label5";
+            label5.Size = new Size(212, 30);
+            label5.TabIndex = 5;
+            label5.Text = "Оюутан: Б.Буянзаяа";
+            label5.Click += label5_Click;
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Font = new Font("Segoe UI", 13F);
+            label6.ForeColor = SystemColors.ButtonHighlight;
+            label6.Location = new Point(8, 217);
+            label6.Name = "label6";
+            label6.Size = new Size(283, 30);
+            label6.TabIndex = 6;
+            label6.Text = "Оюутны код: M.SW24D005";
+            // 
             // AboutForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(255, 128, 128);
             ClientSize = new Size(542, 273);
+            Controls.Add(label6);
+            Controls.Add(label5);
             Controls.Add(button1);
             Controls.Add(label4);
             Controls.Add(label3);
@@ -121,5 +149,7 @@
         private Label label3;
         private Label label4;
         private Button button1;
+        private Label label5;
+        private Label label6;
     }
 }

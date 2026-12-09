@@ -17,5 +17,10 @@ namespace Temdegleliin_Devter
             AboutForm about = new AboutForm();
             about.ShowDialog();
         }
+
+        private void statusStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
+        {
+
+        }
     }
 }
