@@ -89,7 +89,7 @@
             button1.DialogResult = DialogResult.OK;
             button1.FlatStyle = FlatStyle.Flat;
             button1.ForeColor = Color.White;
-            button1.Location = new Point(12, 146);
+            button1.Location = new Point(218, 223);
             button1.Name = "button1";
             button1.Size = new Size(115, 38);
             button1.TabIndex = 4;
@@ -101,7 +101,7 @@
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI", 13F);
             label5.ForeColor = SystemColors.ButtonHighlight;
-            label5.Location = new Point(8, 187);
+            label5.Location = new Point(0, 133);
             label5.Name = "label5";
             label5.Size = new Size(212, 30);
             label5.TabIndex = 5;
@@ -113,7 +113,7 @@
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI", 13F);
             label6.ForeColor = SystemColors.ButtonHighlight;
-            label6.Location = new Point(8, 217);
+            label6.Location = new Point(0, 163);
             label6.Name = "label6";
             label6.Size = new Size(283, 30);
             label6.TabIndex = 6;
